@@ -2,27 +2,27 @@ name: New DSA Problem
 description: Add a new problem to solve
 labels: ["needs solution"]
 body:
-     - type: input
-     id: title
-     attributes:
+    - type: input
+    id: title
+    attributes:
       label: Problem Name
       placeholder: Two Sum
-     validations:
+    validations:
       required: true
-     - type: input
-     id: link
-     attributes:
+    - type: input
+    id: link
+    attributes:
       label: Problem Link
-      placeholder: https://leetcode.com/problems/two-sum/
-     validations:
+      placeholder: "https://leetcode.com/problems/two-sum/"
+    validations:
       required: true
-     - type: dropdown
-     id: difficulty
-     attributes:
+    - type: dropdown
+    id: difficulty
+    attributes:
       label: Difficulty
       options:
                 - easy
                 - medium
                 - hard
-     validations:
+    validations:
       required: true
