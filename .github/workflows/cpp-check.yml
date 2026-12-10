@@ -1,0 +1,10 @@
+name: C++ Check
+on: [pull_request]
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+            - uses: actions/checkout@v4
+            - name: Compile changed cpp files
+        run: |
+          for f in $(git diff --name-only origin/main...HEAD | grep '\.cpp$'); do echo "Checking $f"; g++ -std=c++17 -O2 -o /tmp/a.out "$f"; done
